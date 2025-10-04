@@ -1,0 +1,626 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		82633F232E90CC3200F7E10B /* GlobeCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82633F222E90CC3200F7E10B /* GlobeCore.swift */; };
+		8292AA6A2E90B5FD00D15B6F /* MicrogridMatchmakerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8292AA692E90B5FD00D15B6F /* MicrogridMatchmakerApp.swift */; };
+		8292AA6C2E90B5FD00D15B6F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8292AA6B2E90B5FD00D15B6F /* ContentView.swift */; };
+		8292AA6E2E90B5FE00D15B6F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8292AA6D2E90B5FE00D15B6F /* Assets.xcassets */; };
+		8292AA712E90B5FE00D15B6F /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8292AA702E90B5FE00D15B6F /* Preview Assets.xcassets */; };
+		8292AA7B2E90B5FE00D15B6F /* MicrogridMatchmakerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8292AA7A2E90B5FE00D15B6F /* MicrogridMatchmakerTests.swift */; };
+		8292AA852E90B5FE00D15B6F /* MicrogridMatchmakerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8292AA842E90B5FE00D15B6F /* MicrogridMatchmakerUITests.swift */; };
+		8292AA872E90B5FE00D15B6F /* MicrogridMatchmakerUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8292AA862E90B5FE00D15B6F /* MicrogridMatchmakerUITestsLaunchTests.swift */; };
+		8292AA942E90BA3500D15B6F /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8292AA932E90BA3500D15B6F /* HomeView.swift */; };
+		8292AA992E90C11400D15B6F /* GlobeTestScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8292AA952E90C11400D15B6F /* GlobeTestScreen.swift */; };
+		8292AA9A2E90C11400D15B6F /* GlobeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8292AA962E90C11400D15B6F /* GlobeView.swift */; };
+		8292AA9B2E90C11400D15B6F /* GyroLook.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8292AA972E90C11400D15B6F /* GyroLook.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8292AA772E90B5FE00D15B6F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8292AA5E2E90B5FD00D15B6F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8292AA652E90B5FD00D15B6F;
+			remoteInfo = MicrogridMatchmaker;
+		};
+		8292AA812E90B5FE00D15B6F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8292AA5E2E90B5FD00D15B6F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8292AA652E90B5FD00D15B6F;
+			remoteInfo = MicrogridMatchmaker;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		82633F212E90CC2100F7E10B /* GlobeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobeView.swift; sourceTree = "<group>"; };
+		82633F222E90CC3200F7E10B /* GlobeCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobeCore.swift; sourceTree = "<group>"; };
+		8292AA662E90B5FD00D15B6F /* MicrogridMatchmaker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MicrogridMatchmaker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8292AA692E90B5FD00D15B6F /* MicrogridMatchmakerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicrogridMatchmakerApp.swift; sourceTree = "<group>"; };
+		8292AA6B2E90B5FD00D15B6F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8292AA6D2E90B5FE00D15B6F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8292AA702E90B5FE00D15B6F /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		8292AA762E90B5FE00D15B6F /* MicrogridMatchmakerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MicrogridMatchmakerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8292AA7A2E90B5FE00D15B6F /* MicrogridMatchmakerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicrogridMatchmakerTests.swift; sourceTree = "<group>"; };
+		8292AA802E90B5FE00D15B6F /* MicrogridMatchmakerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MicrogridMatchmakerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8292AA842E90B5FE00D15B6F /* MicrogridMatchmakerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicrogridMatchmakerUITests.swift; sourceTree = "<group>"; };
+		8292AA862E90B5FE00D15B6F /* MicrogridMatchmakerUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicrogridMatchmakerUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		8292AA932E90BA3500D15B6F /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		8292AA952E90C11400D15B6F /* GlobeTestScreen.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GlobeTestScreen.swift; sourceTree = "<group>"; };
+		8292AA962E90C11400D15B6F /* GlobeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GlobeView.swift; sourceTree = "<group>"; };
+		8292AA972E90C11400D15B6F /* GyroLook.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GyroLook.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8292AA632E90B5FD00D15B6F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8292AA732E90B5FE00D15B6F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8292AA7D2E90B5FE00D15B6F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		82633F202E90CC1800F7E10B /* Globe */ = {
+			isa = PBXGroup;
+			children = (
+				82633F212E90CC2100F7E10B /* GlobeView.swift */,
+				82633F222E90CC3200F7E10B /* GlobeCore.swift */,
+			);
+			name = Globe;
+			path = ../../../../Desktop/Globe;
+			sourceTree = "<group>";
+		};
+		8292AA5D2E90B5FD00D15B6F = {
+			isa = PBXGroup;
+			children = (
+				8292AA682E90B5FD00D15B6F /* MicrogridMatchmaker */,
+				8292AA792E90B5FE00D15B6F /* MicrogridMatchmakerTests */,
+				8292AA832E90B5FE00D15B6F /* MicrogridMatchmakerUITests */,
+				8292AA672E90B5FD00D15B6F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8292AA672E90B5FD00D15B6F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8292AA662E90B5FD00D15B6F /* MicrogridMatchmaker.app */,
+				8292AA762E90B5FE00D15B6F /* MicrogridMatchmakerTests.xctest */,
+				8292AA802E90B5FE00D15B6F /* MicrogridMatchmakerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8292AA682E90B5FD00D15B6F /* MicrogridMatchmaker */ = {
+			isa = PBXGroup;
+			children = (
+				8292AA692E90B5FD00D15B6F /* MicrogridMatchmakerApp.swift */,
+				8292AA932E90BA3500D15B6F /* HomeView.swift */,
+				8292AA982E90C11400D15B6F /* Experiments */,
+				8292AA6B2E90B5FD00D15B6F /* ContentView.swift */,
+				8292AA6D2E90B5FE00D15B6F /* Assets.xcassets */,
+				8292AA6F2E90B5FE00D15B6F /* Preview Content */,
+			);
+			path = MicrogridMatchmaker;
+			sourceTree = "<group>";
+		};
+		8292AA6F2E90B5FE00D15B6F /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				8292AA702E90B5FE00D15B6F /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		8292AA792E90B5FE00D15B6F /* MicrogridMatchmakerTests */ = {
+			isa = PBXGroup;
+			children = (
+				8292AA7A2E90B5FE00D15B6F /* MicrogridMatchmakerTests.swift */,
+			);
+			path = MicrogridMatchmakerTests;
+			sourceTree = "<group>";
+		};
+		8292AA832E90B5FE00D15B6F /* MicrogridMatchmakerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				8292AA842E90B5FE00D15B6F /* MicrogridMatchmakerUITests.swift */,
+				8292AA862E90B5FE00D15B6F /* MicrogridMatchmakerUITestsLaunchTests.swift */,
+			);
+			path = MicrogridMatchmakerUITests;
+			sourceTree = "<group>";
+		};
+		8292AA982E90C11400D15B6F /* Experiments */ = {
+			isa = PBXGroup;
+			children = (
+				8292AA952E90C11400D15B6F /* GlobeTestScreen.swift */,
+				8292AA962E90C11400D15B6F /* GlobeView.swift */,
+				82633F202E90CC1800F7E10B /* Globe */,
+				8292AA972E90C11400D15B6F /* GyroLook.swift */,
+			);
+			path = Experiments;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8292AA652E90B5FD00D15B6F /* MicrogridMatchmaker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8292AA8A2E90B5FE00D15B6F /* Build configuration list for PBXNativeTarget "MicrogridMatchmaker" */;
+			buildPhases = (
+				8292AA622E90B5FD00D15B6F /* Sources */,
+				8292AA632E90B5FD00D15B6F /* Frameworks */,
+				8292AA642E90B5FD00D15B6F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MicrogridMatchmaker;
+			productName = MicrogridMatchmaker;
+			productReference = 8292AA662E90B5FD00D15B6F /* MicrogridMatchmaker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8292AA752E90B5FE00D15B6F /* MicrogridMatchmakerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8292AA8D2E90B5FE00D15B6F /* Build configuration list for PBXNativeTarget "MicrogridMatchmakerTests" */;
+			buildPhases = (
+				8292AA722E90B5FE00D15B6F /* Sources */,
+				8292AA732E90B5FE00D15B6F /* Frameworks */,
+				8292AA742E90B5FE00D15B6F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8292AA782E90B5FE00D15B6F /* PBXTargetDependency */,
+			);
+			name = MicrogridMatchmakerTests;
+			productName = MicrogridMatchmakerTests;
+			productReference = 8292AA762E90B5FE00D15B6F /* MicrogridMatchmakerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		8292AA7F2E90B5FE00D15B6F /* MicrogridMatchmakerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8292AA902E90B5FE00D15B6F /* Build configuration list for PBXNativeTarget "MicrogridMatchmakerUITests" */;
+			buildPhases = (
+				8292AA7C2E90B5FE00D15B6F /* Sources */,
+				8292AA7D2E90B5FE00D15B6F /* Frameworks */,
+				8292AA7E2E90B5FE00D15B6F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8292AA822E90B5FE00D15B6F /* PBXTargetDependency */,
+			);
+			name = MicrogridMatchmakerUITests;
+			productName = MicrogridMatchmakerUITests;
+			productReference = 8292AA802E90B5FE00D15B6F /* MicrogridMatchmakerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8292AA5E2E90B5FD00D15B6F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					8292AA652E90B5FD00D15B6F = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					8292AA752E90B5FE00D15B6F = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 8292AA652E90B5FD00D15B6F;
+					};
+					8292AA7F2E90B5FE00D15B6F = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 8292AA652E90B5FD00D15B6F;
+					};
+				};
+			};
+			buildConfigurationList = 8292AA612E90B5FD00D15B6F /* Build configuration list for PBXProject "MicrogridMatchmaker" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8292AA5D2E90B5FD00D15B6F;
+			productRefGroup = 8292AA672E90B5FD00D15B6F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8292AA652E90B5FD00D15B6F /* MicrogridMatchmaker */,
+				8292AA752E90B5FE00D15B6F /* MicrogridMatchmakerTests */,
+				8292AA7F2E90B5FE00D15B6F /* MicrogridMatchmakerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8292AA642E90B5FD00D15B6F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8292AA712E90B5FE00D15B6F /* Preview Assets.xcassets in Resources */,
+				8292AA6E2E90B5FE00D15B6F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8292AA742E90B5FE00D15B6F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8292AA7E2E90B5FE00D15B6F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8292AA622E90B5FD00D15B6F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8292AA942E90BA3500D15B6F /* HomeView.swift in Sources */,
+				8292AA992E90C11400D15B6F /* GlobeTestScreen.swift in Sources */,
+				8292AA9A2E90C11400D15B6F /* GlobeView.swift in Sources */,
+				8292AA9B2E90C11400D15B6F /* GyroLook.swift in Sources */,
+				8292AA6C2E90B5FD00D15B6F /* ContentView.swift in Sources */,
+				82633F232E90CC3200F7E10B /* GlobeCore.swift in Sources */,
+				8292AA6A2E90B5FD00D15B6F /* MicrogridMatchmakerApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8292AA722E90B5FE00D15B6F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8292AA7B2E90B5FE00D15B6F /* MicrogridMatchmakerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8292AA7C2E90B5FE00D15B6F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8292AA872E90B5FE00D15B6F /* MicrogridMatchmakerUITestsLaunchTests.swift in Sources */,
+				8292AA852E90B5FE00D15B6F /* MicrogridMatchmakerUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8292AA782E90B5FE00D15B6F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8292AA652E90B5FD00D15B6F /* MicrogridMatchmaker */;
+			targetProxy = 8292AA772E90B5FE00D15B6F /* PBXContainerItemProxy */;
+		};
+		8292AA822E90B5FE00D15B6F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8292AA652E90B5FD00D15B6F /* MicrogridMatchmaker */;
+			targetProxy = 8292AA812E90B5FE00D15B6F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		8292AA882E90B5FE00D15B6F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8292AA892E90B5FE00D15B6F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8292AA8B2E90B5FE00D15B6F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MicrogridMatchmaker/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.culture.MicrogridMatchmaker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8292AA8C2E90B5FE00D15B6F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MicrogridMatchmaker/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.culture.MicrogridMatchmaker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8292AA8E2E90B5FE00D15B6F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.culture.MicrogridMatchmakerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MicrogridMatchmaker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MicrogridMatchmaker";
+			};
+			name = Debug;
+		};
+		8292AA8F2E90B5FE00D15B6F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.culture.MicrogridMatchmakerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MicrogridMatchmaker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MicrogridMatchmaker";
+			};
+			name = Release;
+		};
+		8292AA912E90B5FE00D15B6F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.culture.MicrogridMatchmakerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MicrogridMatchmaker;
+			};
+			name = Debug;
+		};
+		8292AA922E90B5FE00D15B6F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.culture.MicrogridMatchmakerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MicrogridMatchmaker;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8292AA612E90B5FD00D15B6F /* Build configuration list for PBXProject "MicrogridMatchmaker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8292AA882E90B5FE00D15B6F /* Debug */,
+				8292AA892E90B5FE00D15B6F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8292AA8A2E90B5FE00D15B6F /* Build configuration list for PBXNativeTarget "MicrogridMatchmaker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8292AA8B2E90B5FE00D15B6F /* Debug */,
+				8292AA8C2E90B5FE00D15B6F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8292AA8D2E90B5FE00D15B6F /* Build configuration list for PBXNativeTarget "MicrogridMatchmakerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8292AA8E2E90B5FE00D15B6F /* Debug */,
+				8292AA8F2E90B5FE00D15B6F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8292AA902E90B5FE00D15B6F /* Build configuration list for PBXNativeTarget "MicrogridMatchmakerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8292AA912E90B5FE00D15B6F /* Debug */,
+				8292AA922E90B5FE00D15B6F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8292AA5E2E90B5FD00D15B6F /* Project object */;
+}
